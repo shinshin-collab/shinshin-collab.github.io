@@ -29,8 +29,8 @@
       <a class="btn" href="#spec">動作環境を見る</a>
     </div>
     <div>
-      <img class="shot" src="img/hero.png" width="1280" height="720" alt="Sakimiterra の画面。左に WBS の表、右にガントチャート。ユニットバス組み立ての日数を 4日に延ばし、確認で「動かす」をクリックした直後で、後ろの 6件の作業が色付きで 2日ずれている">
-      <p class="caption">「ユニットバス組み立て」を 2日延ばした直後。動く 6件を確かめて「動かす」をクリックすると、まとめてずれ、変わった行が色付きになります。</p>
+      <img class="shot" src="img/hero.png" width="1280" height="720" alt="Sakimiterra の画面。左に WBS の表、右にガントチャート。ユニットバス組み立ての日数を 4日に延ばし、確認で「後続を変更する」をクリックした直後で、日付が変わった後ろの 5件の作業に色が付いている">
+      <p class="caption">「ユニットバス組み立て」を 2日延ばした直後。日付が変わる 5件を確かめて「後続を変更する」をクリックすると、まとめて変わり、変わった行に色が付きます。引き渡しの日は動きません。</p>
     </div>
   </div>
 </section>
@@ -67,7 +67,7 @@
     <h2>Sakimiterra でできること</h2>
     <div class="grid g3">
       <div class="card"><h3>Excel と同じ手つきで入力</h3>矢印キーで動いてそのまま打つ。Enter で確定、Ctrl+Enter で行を追加、Alt+Shift+→ で字下げ。Excel から複数行を貼り付けると、先頭の空白から階層もそのまま取り込みます。</div>
-      <div class="card"><h3>遅れが後ろに自動で伝わる</h3>前の作業の予定を延ばすと、つながっている作業がすべて同じ稼働日数だけずれます。土日・祝日・会社の休みは飛ばして数えます。動かす前に、動く作業と日付を一覧で確かめられます。</div>
+      <div class="card"><h3>遅れが後ろに自動で伝わる</h3>前の作業の予定を延ばすと、つながっている作業の日付が、必要な日数だけ後ろへ変わります。土日・祝日・会社の休みは飛ばして数えます。変える前に、変わる作業と日付を一覧で確かめられます。引き渡しなどの約束した日に間に合わなくなる変更は、その場で知らせます。</div>
       <div class="card">
         <svg class="arch" width="220" height="90" viewBox="0 0 220 90" role="img" aria-label="社内 LAN の中のサーバーで、コンテナ1つが動く構成">
           <rect x="1" y="1" width="218" height="88" rx="8" fill="#f5f7fa" stroke="#cbd2d9" stroke-dasharray="4 3"/>
@@ -88,8 +88,8 @@
 <section>
   <div class="wrap">
     <h2>動いているところ</h2>
-    <img class="shot" src="img/cascade.gif" width="1280" height="720" loading="lazy" alt="作業の日数を 2日から 4日に変えて Enter を押すと、動く 6件の作業と変更後の日付の一覧が出て、もう一度 Enter（動かす）を押すと、後ろの作業がまとめて 2日ずれ、ガントチャートのバーが動く様子">
-    <p class="caption">日数を 2 → 4 に変えて Enter。動く 6件と日付を確かめて、もう一度 Enter（動かす）で、まとめてずれます。Ctrl+Z で戻せます。</p>
+    <img class="shot" src="img/cascade.gif" width="1280" height="720" loading="lazy" alt="作業の日数を 2日から 4日に変えて Enter を押すと、日付が変わる 5件の作業と変更後の日付の一覧が出て、「後続を変更する」を押すと、後ろの作業の日付がまとめて変わり、引き渡しの日はそのまま残る様子">
+    <p class="caption">日数を 2 → 4 に変えて Enter。変わる 5件と日付を確かめて「後続を変更する」を押すと、まとめて変わります。Ctrl+Z で戻せます。</p>
   </div>
 </section>
 
@@ -124,7 +124,7 @@
       <tr><th>導入</th><td>サーバーの CPU（amd64 / arm64）に合う Zip を展開 → <code>docker load -i image.tar.gz</code> → <code>cp .env.example .env</code> → <code>docker compose up -d</code></td></tr>
       <tr><th>動作環境</th><td>Linux / Windows（WSL2 + Docker Desktop）/ macOS。amd64・arm64。Docker Engine 24 以降・Docker Compose v2.24 以降</td></tr>
       <tr><th>推奨の規模</th><td>同時に操作する人 30人・ユーザー 500人・1つのプロジェクトの作業 3,000件まで（CPU 2コア・メモリ 2 GB で確認）</td></tr>
-      <tr><th>ブラウザー</th><td>Chrome・Edge・Firefox の最新版（PC は画面の幅 1280px 以上）。タブレットは参照と実績の入力</td></tr>
+      <tr><th>ブラウザー</th><td>Chrome・Edge（動作を確認した版はマニュアルに記載）（PC は画面の幅 1280px 以上）。タブレットは参照と実績の入力</td></tr>
       <tr><th>ネットワーク</th><td>外部への通信なし。画面の部品・フォント・マニュアルも同梱。日本の祝日は 2025〜2027年を最初から登録</td></tr>
       <tr><th>言語</th><td>日本語・English (US)・English (UK) から、システムで 1つ選びます。日付の形も言語に合わせます</td></tr>
       <tr><th>認証</th><td>ID とパスワード（argon2）。10回失敗で 15分ロック</td></tr>

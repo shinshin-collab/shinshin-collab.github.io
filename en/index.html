@@ -30,8 +30,8 @@
       <a class="btn" href="#spec">See the requirements</a>
     </div>
     <div>
-      <img class="shot" src="../img/hero.en.png" width="1280" height="720" alt="The Sakimiterra screen. The WBS table is on the left and the Gantt chart on the right. Right after extending “Assemble the unit bath” to 4 days and pressing “Move” in the confirmation: the 6 tasks after it have moved 2 days later and are highlighted">
-      <p class="caption">Right after extending “Assemble the unit bath” by 2 days. Check the 6 tasks that will move and press “Move”: they move together, and the changed rows are highlighted.</p>
+      <img class="shot" src="../img/hero.en.png" width="1280" height="720" alt="The Sakimiterra screen. The WBS table is on the left and the Gantt chart on the right. Right after extending “Assemble the unit bath” to 4 days and clicking “Change successors” in the confirmation: the 5 tasks after it have new dates and are highlighted">
+      <p class="caption">Right after extending “Assemble the unit bath” by 2 days. Check the 5 tasks whose dates will change and click “Change successors”: they change together, and the changed rows are highlighted. The handover date stays the same.</p>
     </div>
   </div>
 </section>
@@ -68,7 +68,7 @@
     <h2>What Sakimiterra does</h2>
     <div class="grid g3">
       <div class="card"><h3>Enter data the way you do in Excel</h3>Move with the arrow keys and type. Enter to confirm, Ctrl+Enter to add a row, Alt+Shift+→ to indent. Paste several rows from Excel, and the levels come in from the leading spaces.</div>
-      <div class="card"><h3>Delays carry forward automatically</h3>Extend the plan of a task, and all the linked tasks after it move by the same number of working days. Weekends, holidays and company days off are skipped. Before they move, you can check the tasks and their new dates in a list.</div>
+      <div class="card"><h3>Delays carry forward automatically</h3>Extend the plan of a task, and the linked tasks after it move later by as many days as needed. Weekends, holidays and company days off are skipped. Before they change, you can check the tasks and their new dates in a list. If a promised day such as a handover would be missed, you are told right away.</div>
       <div class="card">
         <svg class="arch" width="220" height="90" viewBox="0 0 220 90" role="img" aria-label="One container runs on a server inside the internal network">
           <rect x="1" y="1" width="218" height="88" rx="8" fill="#f5f7fa" stroke="#cbd2d9" stroke-dasharray="4 3"/>
@@ -89,8 +89,8 @@
 <section>
   <div class="wrap">
     <h2>See it in action</h2>
-    <img class="shot" src="../img/cascade.en.gif" width="1280" height="720" loading="lazy" alt="Changing the days of a task from 2 to 4 and pressing Enter shows the 6 tasks that will move with their new dates; pressing Enter again (Move) moves the tasks after it 2 days later together, and the bars in the Gantt chart move">
-    <p class="caption">Change the days from 2 to 4 and press Enter. Check the 6 tasks and their dates, then press Enter again (Move): they move together. Ctrl+Z puts them back.</p>
+    <img class="shot" src="../img/cascade.en.gif" width="1280" height="720" loading="lazy" alt="Changing the days of a task from 2 to 4 and pressing Enter shows the 5 tasks that will change with their new dates; clicking “Change successors” moves the tasks after it together, while the handover date stays the same">
+    <p class="caption">Change the days from 2 to 4 and press Enter. Check the 5 tasks and their dates, then click “Change successors”: they change together. Ctrl+Z puts them back.</p>
   </div>
 </section>
 
@@ -125,7 +125,7 @@
       <tr><th>Installation</th><td>Unzip the Zip for your server's CPU (amd64 / arm64) → <code>docker load -i image.tar.gz</code> → <code>cp .env.example .env</code> → <code>docker compose up -d</code></td></tr>
       <tr><th>Platforms</th><td>Linux / Windows (WSL2 + Docker Desktop) / macOS. amd64 and arm64. Docker Engine 24 or later, Docker Compose v2.24 or later</td></tr>
       <tr><th>Recommended scale</th><td>Up to 30 people working at the same time, 500 users and 3,000 tasks in one project (checked with 2 CPU cores and 2 GB of memory)</td></tr>
-      <tr><th>Browsers</th><td>The latest Chrome, Edge or Firefox (on a PC, a screen at least 1280px wide). Tablets can view and enter actuals</td></tr>
+      <tr><th>Browsers</th><td>Chrome or Edge (the versions checked are in the manual) (on a PC, a screen at least 1280px wide). Tablets can view and enter actuals</td></tr>
       <tr><th>Network</th><td>No outbound connections. Screen components, fonts and the manual are included. Japanese holidays for 2025–2027 are preset</td></tr>
       <tr><th>Language</th><td>Japanese, English (US) or English (UK), one for the whole system. Dates follow the language (Nov 5, 2026 / 5 Nov 2026)</td></tr>
       <tr><th>Sign-in</th><td>ID and password (argon2). Locked for 15 minutes after 10 failures</td></tr>
